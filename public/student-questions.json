@@ -1,0 +1,808 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-03",
+  "collectionStatus": "draft",
+  "disclaimer": "Sorular gerçek öğrenci görüşmeleriyle toplanmamıştır; platform tasarımına yönelik sentezlenmiş ihtiyaçlara örneklerdir.",
+  "questions": [
+    {
+      "id": "q-001",
+      "category": "Şehir ve yaşam",
+      "question": "Şehir değiştirmek benim için nasıl olur?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-002",
+      "category": "Şehir ve yaşam",
+      "question": "Kampüs ne kadar güvenli?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-003",
+      "category": "Şehir ve yaşam",
+      "question": "Toplu taşıma saatleri uygun mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-004",
+      "category": "Şehir ve yaşam",
+      "question": "Öğrenci bütçesiyle yaşam mümkün mü?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-005",
+      "category": "Şehir ve yaşam",
+      "question": "Şehirde sosyal etkinlik seçenekleri geniş mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-006",
+      "category": "Şehir ve yaşam",
+      "question": "Aylık kira ne kadar olabilir?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-007",
+      "category": "Şehir ve yaşam",
+      "question": "Gıda ve ulaşım maliyeti nasıl?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-008",
+      "category": "Şehir ve yaşam",
+      "question": "Şehirde internet altyapısı iyi mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-009",
+      "category": "Şehir ve yaşam",
+      "question": "Kampüs dışında yaşamak kolay mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-010",
+      "category": "Şehir ve yaşam",
+      "question": "Şehir mezuna karşı öğrenci dostu mu?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-011",
+      "category": "Barınma",
+      "question": "Yurt başvurusu ne zaman açılıyor?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-012",
+      "category": "Barınma",
+      "question": "Yurt kontenjanı yetersiz mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-013",
+      "category": "Barınma",
+      "question": "Yurt kampüse ne kadar yakın?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-014",
+      "category": "Barınma",
+      "question": "Yurt ücretleri hangi aralıkta?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-015",
+      "category": "Barınma",
+      "question": "Özel yurt ve KYK arasında fark nedir?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-016",
+      "category": "Barınma",
+      "question": "Yurtlarda oda seçenekleri nasıl?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-017",
+      "category": "Barınma",
+      "question": "Yurtta çalışma alanları var mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-018",
+      "category": "Barınma",
+      "question": "Yurt güvenliği nasıl?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-019",
+      "category": "Barınma",
+      "question": "Barınma desteği alabilir miyim?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-020",
+      "category": "Barınma",
+      "question": "Yurtta kalmak zorunlu mu?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-021",
+      "category": "Akademik yaşam",
+      "question": "Dersler ne kadar yoğun?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-022",
+      "category": "Akademik yaşam",
+      "question": "Sınav sistemi nasıl işliyor?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-023",
+      "category": "Akademik yaşam",
+      "question": "Devamsızlık kuralları katı mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-024",
+      "category": "Akademik yaşam",
+      "question": "Derslerin çoğu hangi dilde?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-025",
+      "category": "Akademik yaşam",
+      "question": "Öğrenci danışmanlığı yeterli mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-026",
+      "category": "Akademik yaşam",
+      "question": "Bölümde yüksek lisans fırsatı var mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-027",
+      "category": "Akademik yaşam",
+      "question": "Laboratuvar olanakları nasıl?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-028",
+      "category": "Akademik yaşam",
+      "question": "Kütüphane ve çalışma alanları yeterli mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-029",
+      "category": "Akademik yaşam",
+      "question": "Yurt dışı değişim kolay mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-030",
+      "category": "Akademik yaşam",
+      "question": "Öğrenciler öğretim üyelerine erişebiliyor mu?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-031",
+      "category": "Kariyer",
+      "question": "Staj bulmak zor mu?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-032",
+      "category": "Kariyer",
+      "question": "Üniversitenin kariyer merkezi aktif mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-033",
+      "category": "Kariyer",
+      "question": "Mezunlar hangi sektörlerde iş buluyor?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-034",
+      "category": "Kariyer",
+      "question": "Mülakata hazırlık desteği var mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-035",
+      "category": "Kariyer",
+      "question": "İşverenlerle iletişim fırsatı oluyor mu?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-036",
+      "category": "Kariyer",
+      "question": "Bölümün mezun istihdamı nasıl?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-037",
+      "category": "Kariyer",
+      "question": "Mezunlar yüksek lisansa gidiyor mu?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-038",
+      "category": "Kariyer",
+      "question": "Startup ekosistemi aktif mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-039",
+      "category": "Kariyer",
+      "question": "Şirket stajları ücretli mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-040",
+      "category": "Kariyer",
+      "question": "Uluslararası kariyer desteği var mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-041",
+      "category": "Sosyal yaşam",
+      "question": "Kulüpler aktif mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-042",
+      "category": "Sosyal yaşam",
+      "question": "Öğrenci topluluklarına katılmak kolay mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-043",
+      "category": "Sosyal yaşam",
+      "question": "Kampüste spor olanakları nasıl?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-044",
+      "category": "Sosyal yaşam",
+      "question": "Kültürel etkinlikler sık oluyor mu?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-045",
+      "category": "Sosyal yaşam",
+      "question": "Engelli öğrenciler için erişim nasıl?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-046",
+      "category": "Sosyal yaşam",
+      "question": "Öğrenci dayanışması güçlü mü?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-047",
+      "category": "Sosyal yaşam",
+      "question": "Farklı şehirlerden gelenler uyumuyor mu?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-048",
+      "category": "Sosyal yaşam",
+      "question": "Kampüs sosyal alanları yeterli mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-049",
+      "category": "Sosyal yaşam",
+      "question": "Etkinlikler düşük bütçeyle yapılabiliyor mu?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-050",
+      "category": "Sosyal yaşam",
+      "question": "Şehir dışı geziler düzenleniyor mu?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-051",
+      "category": "Eğitim dili",
+      "question": "Bölümün eğitim dili nedir?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-052",
+      "category": "Eğitim dili",
+      "question": "Hazırlık zorunlu mu?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-053",
+      "category": "Eğitim dili",
+      "question": "İngilizce yetersiz olursa destek var mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-054",
+      "category": "Eğitim dili",
+      "question": "İngilizce ders yoğunluğu nasıl?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-055",
+      "category": "Eğitim dili",
+      "question": "Ders kitapları İngilizce mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-056",
+      "category": "Eğitim dili",
+      "question": "Sınavlar İngilizce mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-057",
+      "category": "Eğitim dili",
+      "question": "Türkçe kaynaklar yeterli mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-058",
+      "category": "Eğitim dili",
+      "question": "Erasmus için dil şartı nedir?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-059",
+      "category": "Eğitim dili",
+      "question": "Dil puanı bursları etkiler mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-060",
+      "category": "Eğitim dili",
+      "question": "Mezuniyet için dil şartı var mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-061",
+      "category": "Ekonomi ve burs",
+      "question": "Bursların şartları nedir?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-062",
+      "category": "Ekonomi ve burs",
+      "question": "Burs kesilme riski var mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-063",
+      "category": "Ekonomi ve burs",
+      "question": "Ücretli bölüm mü?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-064",
+      "category": "Ekonomi ve burs",
+      "question": "Yarı zamanlı iş bulmak mümkün mü?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-065",
+      "category": "Ekonomi ve burs",
+      "question": "Öğrenim ücreti her yıl artıyor mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-066",
+      "category": "Ekonomi ve burs",
+      "question": "Aile gelirine göre destek var mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-067",
+      "category": "Ekonomi ve burs",
+      "question": "Stajlar ücretli mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-068",
+      "category": "Ekonomi ve burs",
+      "question": "Vakıf üniversitesinde maliyet gerçekçi mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-069",
+      "category": "Ekonomi ve burs",
+      "question": "İndirimli yemek seçeneği var mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-070",
+      "category": "Ekonomi ve burs",
+      "question": "Toplam yıllık maliyet nedir?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-071",
+      "category": "Tercih süreci",
+      "question": "Bu bölüm benim puanım için uygun mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-072",
+      "category": "Tercih süreci",
+      "question": "Puanımın altına inmek riskli mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-073",
+      "category": "Tercih süreci",
+      "question": "Sıralama kayması olursa ne yapmalıyım?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-074",
+      "category": "Tercih süreci",
+      "question": "Bu bölümü kaçıncı sıraya koymalıyım?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-075",
+      "category": "Tercih süreci",
+      "question": "Alternatif bölüm seçenekleri nelerdir?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-076",
+      "category": "Tercih süreci",
+      "question": "Üniversite mi bölüm mü öncelik?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-077",
+      "category": "Tercih süreci",
+      "question": "Aynı puanla başka seçenekler var mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-078",
+      "category": "Tercih süreci",
+      "question": "Yerleşememe ihtimali nedir?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-079",
+      "category": "Tercih süreci",
+      "question": "Ertesi yıl tekrar denemeli miyim?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-080",
+      "category": "Tercih süreci",
+      "question": "Geçiş veya çift anadal mümkün mü?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-081",
+      "category": "Uygulamalı eğitim",
+      "question": "Derslerin pratik kısmı yeterli mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-082",
+      "category": "Uygulamalı eğitim",
+      "question": "Laboratuvarlara erişim kolay mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-083",
+      "category": "Uygulamalı eğitim",
+      "question": "Projeler gerçek sektör problemi mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-084",
+      "category": "Uygulamalı eğitim",
+      "question": "Staj zorunlu mu?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-085",
+      "category": "Uygulamalı eğitim",
+      "question": "Teknik atölyeler var mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-086",
+      "category": "Uygulamalı eğitim",
+      "question": "Derslerde ekip çalışması yaygın mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-087",
+      "category": "Uygulamalı eğitim",
+      "question": "Şirketlerle proje fırsatı var mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-088",
+      "category": "Uygulamalı eğitim",
+      "question": "Ar-Ge olanakları nasıl?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-089",
+      "category": "Uygulamalı eğitim",
+      "question": "Üretim tesislerine erişim var mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-090",
+      "category": "Uygulamalı eğitim",
+      "question": "Yazılım/atölye lisansları ücretsiz mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-091",
+      "category": "Sağlık ve destek",
+      "question": "Revir veya sağlık hizmetleri var mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-092",
+      "category": "Sağlık ve destek",
+      "question": "Psikolojik danışmanlık erişilebilir mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-093",
+      "category": "Sağlık ve destek",
+      "question": "Engelli erişimi yeterli mi?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-094",
+      "category": "Sağlık ve destek",
+      "question": "Öğrenci danışmanlığı hızlı mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-095",
+      "category": "Sağlık ve destek",
+      "question": "Kriz anında destek alabilir miyim?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-096",
+      "category": "Sağlık ve destek",
+      "question": "Beslenme desteği var mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-097",
+      "category": "Sağlık ve destek",
+      "question": "Çocuklu öğrencilere destek var mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-098",
+      "category": "Sağlık ve destek",
+      "question": "Özel sağlık hizmeti şart mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-099",
+      "category": "Sağlık ve destek",
+      "question": "Öğrenci virüs aşıları sağlanıyor mu?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    },
+    {
+      "id": "q-100",
+      "category": "Sağlık ve destek",
+      "question": "Güvenlik noktalarına ulaşmak kolay mı?",
+      "sourceType": "student_need_hypothesis",
+      "sourceStatus": "not empirically collected",
+      "verified": false
+    }
+  ]
+}

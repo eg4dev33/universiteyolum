@@ -1,0 +1,40 @@
+import type { Department } from './types'
+
+export const additionalDepartments: Department[] = [
+  {
+    id: 'hukuk',
+    name: 'Hukuk',
+    faculty: 'Hukuk Fakültesi',
+    description: 'Bilkent’te anayasa, ceza ve medeni hukuk derslerinde bir uyuşmazlığı farklı tarafların iddiaları üzerinden incelersin. Uluslararası hukuk dersleri seni başka hukuk sistemleriyle tanıştırır.',
+    duration: 4,
+    language: 'Bilkent’te derslerin %60’ı Türkçe, %40’ı İngilizce',
+    degree: 'Lisans',
+    universityIds: ['bilkent'],
+    careers: ['Hukuk büroları', 'Kamu kurumları', 'Uluslararası kuruluşlar', 'Hukuk araştırmaları'],
+    sourceUrl: 'https://adaybilgi.bilkent.edu.tr/hukuk-fakultesi/',
+  },
+  {
+    id: 'matematik-ogretmenligi',
+    name: 'Matematik Öğretmenliği',
+    faculty: 'Eğitim Fakültesi',
+    description: 'Bir lise öğrencisinin matematik problemini nasıl düşündüğünü anlamayı ve dersi buna göre planlamayı öğrenirsin. ODTÜ programında matematik eğitimiyle birlikte analiz, sayılar teorisi ve lineer cebir çalışırsın.',
+    duration: 4,
+    language: 'ODTÜ’de İngilizce',
+    degree: 'Lisans',
+    universityIds: ['odtu'],
+    careers: ['Ortaöğretimde matematik öğretimi', 'Matematik eğitimi araştırmaları'],
+    sourceUrl: 'https://mse.metu.edu.tr/en/general-information',
+  },
+  {
+    id: 'fizik',
+    name: 'Fizik',
+    faculty: 'Fen-Edebiyat Fakültesi',
+    description: 'Doğa olaylarını matematikle modeller, sonuçları deneyle sınarsın. ODTÜ’de mekanik ve elektromanyetizma derslerine optik ve elektronik laboratuvarları eşlik eder. Lisans öğrencileri araştırma gruplarında görev alabilir.',
+    duration: 4,
+    language: 'ODTÜ’de İngilizce',
+    degree: 'Lisans',
+    universityIds: ['odtu'],
+    careers: ['Deneysel fizik araştırmaları', 'Teknoloji geliştirme', 'Kuramsal fizik araştırmaları'],
+    sourceUrl: 'https://phys.metu.edu.tr/tr/aday-lisans-ogrencilerimiz-icin',
+  },
+]

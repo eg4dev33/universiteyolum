@@ -1,0 +1,19 @@
+﻿.city-photo-row {
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  border-top:1px solid var(--line);
+  padding-block:12px;
+  gap:4px;
+}
+.city-photos .city-photo-row button {
+  display:flex;
+  width:100%;
+  justify-content:flex-start;
+  gap:clamp(12px,2vw,24px);
+  border:0;
+  padding:0;
+}
+.city-photo-row img { width:clamp(88px,12vw,148px); height:84px; object-fit:cover; }
+.city-photo-row button > span { display:grid; gap:2px; }
+.city-photos .city-photo-row strong { font-size:clamp(1.75rem,3vw,3rem); }
+.city-photo-row > a { width:fit-content; font-size:.79rem; color:var(--muted-ink); text-underline-offset:3px; }
